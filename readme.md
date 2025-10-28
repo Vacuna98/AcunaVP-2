@@ -6,5 +6,5 @@
 
  //Create HTML to describe your life, interest, and accomplishments.
 
-// Person who Peer Reviewed your assignment
+// Isaias Gonzalez - I like the layout you made and the colors you picked.
 
