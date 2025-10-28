@@ -1,0 +1,56 @@
+.pinkBG
+{
+    background-color:rgb(184, 10, 187)
+}
+
+.center-item
+{
+    display:flex;
+    justify-content: center;
+    
+   
+}
+
+body
+{
+    background-color: rgb(130, 11, 234);
+}
+
+.border
+{
+     border-radius: 5%;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-family:fantasy;
+}
+
+.pic-center{
+    display: block;
+    justify-content: center;
+    
+
+}
+
+.style1{
+    font-size:larger;
+    font-family: monospace;
+    font-style: bold;
+}
+
+
+.style2{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.style3{
+    font-family: fantasy;
+}
+
+
+
+
+
+
